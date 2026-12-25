@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jyongchul.github.io/michin-inmaek/sitemap.xml
